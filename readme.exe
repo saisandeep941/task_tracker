@@ -1,0 +1,149 @@
+# 🚀 Task Tracker Project (Full Stack - Basic Version)
+
+## 📌 Project Overview
+
+This is a full-stack Task Tracker application built using **Java Spring Boot (Backend)**, **MySQL (Database)**, and **HTML, CSS, JavaScript (Frontend)**.
+
+The project allows users to manage their daily tasks with features like adding, viewing, updating, and deleting tasks.
+
+---
+
+## 🧱 Tech Stack Used
+
+* **Backend:** Java, Spring Boot
+* **Database:** MySQL
+* **Frontend:** HTML, CSS (Dark Theme), JavaScript
+* **API Testing:** Browser / Fetch API
+
+---
+
+## ⚙️ Features Implemented
+
+### ✅ Core Features (Completed)
+
+* Add Task
+* View All Tasks
+* Update Task
+* Delete Task
+* Mark Task as Completed
+
+---
+
+### 📋 Task Attributes
+
+Each task contains:
+
+* Title
+* Description
+* Priority (LOW / MEDIUM / HIGH)
+* Status (PENDING / COMPLETED)
+* Task Type (DAILY / WEEKLY / CUSTOM)
+* Due Date
+* Start Date (optional)
+* End Date (optional)
+
+---
+
+## 🏗️ Project Architecture
+
+Frontend (HTML + JS)
+↓
+REST API (Spring Boot Controller)
+↓
+Repository (Spring Data JPA)
+↓
+MySQL Database
+
+---
+
+## 🔧 Backend Structure
+
+### 1. Model
+
+* `Task.java`
+* Uses `@Entity` to create table automatically in MySQL
+
+### 2. Repository
+
+* `TaskRepository.java`
+* Extends `JpaRepository`
+* Handles DB operations automatically
+
+### 3. Controller
+
+* `TaskController.java`
+* Provides REST APIs:
+
+  * `POST /add` → Add Task
+  * `GET /tasks` → Get All Tasks
+  * `DELETE /delete/{id}` → Delete Task
+  * `PUT /update/{id}` → Update Task
+
+---
+
+## 🎨 Frontend Features
+
+* Dark theme UI
+* Add task form
+* Task list display
+* Complete button
+* Delete button
+* Dynamic rendering using JavaScript (fetch API)
+
+---
+
+## 🔗 API Integration
+
+Frontend communicates with backend using:
+
+```js
+fetch("http://localhost:8080/tasks")
+```
+
+---
+
+## 🗄️ Database
+
+* Database Name: `tasktracker`
+* Tables are auto-created using JPA (`ddl-auto=update`)
+* No manual SQL table creation required
+
+---
+
+## ✅ Current Status
+
+✔ Backend fully working
+✔ Database connected
+✔ Frontend connected
+✔ CRUD operations working
+✔ UI responsive and functional
+
+---
+
+## 🚀 Future Enhancements (Planned)
+
+* 🔐 User Login System
+* 📊 Dashboard with Graphs
+* 📅 Due Task Filtering
+* ⏰ Task Scheduling
+* 🎨 UI Animations & Improvements
+
+---
+
+## 🧠 Learning Outcome
+
+Through this project, I learned:
+
+* Spring Boot basics
+* REST API creation
+* Database integration using JPA
+* Frontend-backend connection
+* Full stack development workflow
+
+---
+
+## 📌 Conclusion
+
+This project is a beginner-to-intermediate level full-stack application demonstrating core CRUD operations and real-world architecture.
+
+---
